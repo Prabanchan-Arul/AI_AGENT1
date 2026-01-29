@@ -1,0 +1,19 @@
+__pycache__
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+env/
+
+# Tools/Output
+screenshots/
+scraped_results.txt
+.DS_Store
+
+# Dependencies
+node_modules/
+.playwright/
+
+# Logs
+*.log
